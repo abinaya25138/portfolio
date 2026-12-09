@@ -252,7 +252,7 @@
   <section id="projects" class="wrap reveal">
     <div class="section-head">
       <span class="section-kicker">04 · Projects</span>
-      <h2>Nine projects</h2>
+      <h2>Ten projects</h2>
       <p>Click through to the code. Every README documents what I found building it, bugs and all.</p>
     </div>
     <div class="filter-row" id="filter-row">
@@ -261,6 +261,7 @@
       <button class="filter-btn" data-filter="Data & ML">Data & ML</button>
       <button class="filter-btn" data-filter="NLP & Search">NLP & Search</button>
       <button class="filter-btn" data-filter="Web Apps">Web Apps</button>
+      <button class="filter-btn" data-filter="Personal">Personal</button>
     </div>
     <div class="project-grid" id="project-grid">
 
@@ -270,8 +271,8 @@
           <span class="project-metric muted">Try it live below ↓</span>
         </div>
         <h3 class="project-title">Grandad's Compass</h3>
-        <p class="project-desc">A safety dashboard I designed for my grandad, who had Alzheimer's: real OpenStreetMap streets, with safe-zone, fall and inactivity alerts, shown on a simulated walk.</p>
-        <div class="project-tech-pills"><span class="tech-pill">JavaScript</span><span class="tech-pill">SVG</span><span class="tech-pill">OpenStreetMap</span><span class="tech-pill">Vercel</span></div>
+        <p class="project-desc">A safety dashboard I designed for my grandad, who had Alzheimer's: real OpenStreetMap streets, with safe-zone, fall and inactivity alerts, shown on a simulated walk. If he goes missing, an AI agent with seven tools plans the search from his real walking routes and drafts a message for neighbours and police in Tamil and English.</p>
+        <div class="project-tech-pills"><span class="tech-pill">JavaScript</span><span class="tech-pill">OpenStreetMap</span><span class="tech-pill">AI agent</span><span class="tech-pill">Gemini / Claude</span><span class="tech-pill">Vercel</span></div>
         <div class="project-arrow">Try the live demo ↓</div>
       </a>
 
@@ -363,6 +364,17 @@
         <div class="project-arrow">View repo →</div>
       </a>
 
+      <a class="project-card" data-category="Personal" href="https://rounds-khaki.vercel.app" target="_blank" rel="noopener">
+        <div class="project-card-head">
+          <span class="project-category">Personal</span>
+          <span class="project-metric muted">Open on your phone ↗</span>
+        </div>
+        <h3 class="project-title">Rounds</h3>
+        <p class="project-desc">The Tabata and interval timer I use at the gym. It installs to my iPhone's home screen and works with no signal: full-screen colours for each phase, spoken cues with the next exercise, a workout builder, and a history of every session.</p>
+        <div class="project-tech-pills"><span class="tech-pill">JavaScript</span><span class="tech-pill">PWA</span><span class="tech-pill">Service Worker</span><span class="tech-pill">Vercel</span></div>
+        <div class="project-arrow">Open the app ↗</div>
+      </a>
+
     </div>
   </section>
 
@@ -381,6 +393,7 @@
           <div class="demo-label"><span class="live-pill"></span>Live · Grandad's Compass</div>
           <h3>Where is Grandad, and is he safe?</h3>
           <p>My grandad had Alzheimer's, and we lost him once. After that, our family tracked him through an old phone sewn into his jacket. I designed this dashboard to do the watching for us: it raises an alert if he leaves a safe zone around home, may have fallen, or stops moving while he is out. He has since passed away, so this is a working prototype. The streets, shops, temples and bus stops are real OpenStreetMap data, and routes follow the actual roads. This demo runs a simulated walk: try "Wanders off" or "Has a fall" under the map.</p>
+          <p>Then press "Plan a search". The page ranks the places to check first by real walking distance, his heading and where he went today, and splits them between two people. An AI agent (Gemini, or Claude) then writes its own plan using seven tools that run on the same map and routing, so it never guesses a distance. It can also explain an alert in context and answer questions about his day. The agent only advises: it can never tell the family to ignore an urgent alert or delay calling the police.</p>
         </div>
         <div class="demo-actions">
           <a class="btn btn-primary" href="https://grandads-compass.vercel.app" target="_blank" rel="noopener">Open full screen ↗</a>
